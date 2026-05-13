@@ -1,0 +1,8 @@
+name: "block-utilities"
+displayName: "Block Utilities"
+author: MDN
+description: "A utilities mod for blocks."
+version: "0.1.0"
+minGameVersion: "157.3"
+hidden: true
+main: "net.ddns.mindustry.blockUtilities.Main"
